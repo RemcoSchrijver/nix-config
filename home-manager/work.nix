@@ -9,8 +9,8 @@
   };
   targets.genericLinux.nixGL = {
     packages = nixgl.packages;
-    defaultWrapper = "mesa";
-    installScripts = [ "mesa" ];
+    defaultWrapper = "nvidia";
+    installScripts = [ "nvidia" ];
   };
 
   imports = [

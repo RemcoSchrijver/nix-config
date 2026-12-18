@@ -2,7 +2,7 @@
 
 {
   home.packages = with pkgs; [
-    awscli
+    # awscli
     okta-aws-cli
     bash-my-aws
     jq
